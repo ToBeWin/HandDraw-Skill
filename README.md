@@ -2,6 +2,8 @@
 
 Agent-native, deterministic whiteboard-animation rendering. A JSON animation DSL drives SVG and text animation through Remotion into MP4.
 
+For Chinese idiom, history, and children's-story shorts that need distinct colored scenes, a frame-zero text cover, local Qwen3 multi-role narration, synchronized subtitles, and licensed-BGM mixing, use the companion project [narrated-handdrawn-story-video](https://github.com/ToBeWin/narrated-handdrawn-story-video).
+
 Optional narration uses free Edge TTS and FFmpeg. It requires network access, but no API key, account, or paid API. Install it once with `python3 -m venv .venv && .venv/bin/pip install -r packages/audio/requirements.txt`.
 
 ## Quick start
